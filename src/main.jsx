@@ -22,7 +22,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(
         <AuthProvider>
           <BrowserRouter>
             {/* <App /> */}
-            <p style={{ textAlign: "center", marginTop: "2rem" , color: "white", fontSize: "1.5rem"}}>
+            <p style={{ textAlign: "center", marginTop: "2rem" , color: "red", fontSize: "1.5rem"}}>
               Site temporarily unavailable
             </p>
           </BrowserRouter>
